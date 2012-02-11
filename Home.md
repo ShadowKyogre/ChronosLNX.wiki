@@ -8,9 +8,9 @@ Welcome to the ChronosLNX wiki!
   * Location
   * Appearance
   * Events
-    * Creating
-    * Configuring
-    * Deleting
+      * Creating
+      * Configuring
+      * Deleting
   * Tweaks
 * Interpreting
   * Planetary hours
