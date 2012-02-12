@@ -12,6 +12,9 @@ Welcome to the ChronosLNX wiki!
       * Configuring
       * Deleting
   * Tweaks
+* Theming
+  * Creating
+  * Overriding
 * Interpreting
   * Planetary hours
     * How they're calculated
