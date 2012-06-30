@@ -1,5 +1,9 @@
+
 Linux
 ====
+* Install pyswisseph and PyQt
+* <specific stuff for this>
+
 
 Windows
 ====
