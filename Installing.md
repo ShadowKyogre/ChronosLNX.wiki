@@ -13,3 +13,4 @@ Pyswisseph:
 ```python
 extra_link_args = ['-lpthread']
 ```
+* build the module and install it
