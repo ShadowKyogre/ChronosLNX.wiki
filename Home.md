@@ -1,5 +1,5 @@
 Welcome to the ChronosLNX wiki!
-
+* Installing
 * The interface
   * Main dialog
   * Calendar
