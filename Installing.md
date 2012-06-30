@@ -7,5 +7,9 @@ Linux
 Windows
 ====
 Pyswisseph:
-* Install Cygwin
-* Install the following packages for cygwin: cmake, make, gcc
+* Install mingw
+* download pyswisseph
+* edit the setup.py file to include the following for building the module: 
+```python
+extra_link_args = ['-lpthread']
+```
