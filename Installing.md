@@ -1,4 +1,3 @@
-
 Linux
 ====
 * Install pyswisseph and PyQt
@@ -8,5 +7,5 @@ Linux
 Windows
 ====
 Pyswisseph:
-* Install MinGW
-* Install CMake
+* Install Cygwin
+* Install the following packages for cygwin: cmake, make, gcc
