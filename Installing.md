@@ -1,7 +1,7 @@
 Linux
 ====
-* Install pyswisseph and PyQt
-* <specific stuff for this>
+* Install pyswisseph, PyQt, and python-dateutil through your distribution's package manager.
+* ...That's pretty much all there is to it.
 
 
 Windows
