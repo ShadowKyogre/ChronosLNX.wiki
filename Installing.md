@@ -6,6 +6,9 @@ Linux
 
 Windows
 ====
+Python 3:
+* follow instructions in installer
+
 Pyswisseph:
 * Install mingw
 * download [pyswisseph](http://pypi.python.org/pypi/pyswisseph/)
@@ -15,5 +18,9 @@ extra_link_args = ['-lpthread']
 ```
 * build the module and install it
 * Now that the module is installed, get [swisseph_18](http://www.astro.com/ftp/swisseph/ephe/archive_zip/sweph_18.zip) and place the contents in c:\swisseph, since this is where it keeps the swisseph ephmeris files
+
 python-dateutil:
 * edit tzwin.py because of [this bug](https://bugs.launchpad.net/dateutil/+bug/1010050)
+
+PyQt:
+* follow instructions in installer
