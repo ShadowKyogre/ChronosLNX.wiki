@@ -1,7 +1,11 @@
 Linux
 ====
 * Install pyswisseph, PyQt, and python-dateutil through your distribution's package manager.
-* ...That's pretty much all there is to it.
+* Download the master tarball or clone the git repository
+* Run with the following command:
+```
+/path/to/python3 main.py
+```
 
 
 Windows
@@ -24,3 +28,10 @@ python-dateutil:
 
 PyQt:
 * follow instructions in installer
+
+Running the program itself:
+* Download the master tarball or clone the git repository
+* Run with the following command:
+```
+\path\to\python3 main.py
+```
