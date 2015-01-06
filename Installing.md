@@ -14,12 +14,14 @@ Python 3:
 * follow instructions in installer
 
 Pyswisseph:
-* Install mingw
+* Install mingw (if 32bit) or TDW-GCC (if 64bit). Don't forget to set up a mingw instance using TDW-GCC if you're using that.
 * download [pyswisseph](http://pypi.python.org/pypi/pyswisseph/)
 * edit the setup.py file to include the following for building the module: 
 ```python
 extra_link_args = ['-lpthread']
 ```
+* If on 64bit, edit the os.system() calls to refer to mingw32-make to build the internal libswe library
+* If on 64bit, edit the Makefile to refer to gcc, not cc
 * build the module (ideally specifying the compiler to be MinGW) and install it
 * Now that the module is installed, get [swisseph_18](http://www.astro.com/ftp/swisseph/ephe/archive_zip/sweph_18.zip) and place the contents in c:\swisseph, since this is where it keeps the swisseph ephmeris files on windows
 
