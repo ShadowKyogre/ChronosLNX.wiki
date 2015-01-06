@@ -14,6 +14,7 @@ Python 3:
 * follow instructions in installer
 
 Pyswisseph:
+These instructions were only tested with [version 1.76.00](https://pypi.python.org/pypi/pyswisseph/1.76.00-1)!
 * Install mingw (if 32bit) or TDW-GCC (if 64bit). Don't forget to set up a mingw instance using TDW-GCC if you're using that.
 * download [pyswisseph](http://pypi.python.org/pypi/pyswisseph/)
 * edit the setup.py file to include the following for building the module: 
